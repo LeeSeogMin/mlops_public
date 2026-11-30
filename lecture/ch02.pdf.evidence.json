@@ -1,9 +1,9 @@
 {
   "source_markdown": "lecture/ch02.md",
-  "source_sha256": "ccf53bede9be7817e2b8310c32484b337ccc41da995fde18ac0edbe236858936",
+  "source_sha256": "3e6989bafc40146aa620d0b0461cdc43655c5fd262f683b9a404342a74366d8b",
   "output_pdf": "lecture/ch02.pdf",
-  "output_bytes": 898958,
-  "generated_at": "2026-11-16T22:27:42.721888+09:00",
+  "output_bytes": 897228,
+  "generated_at": "2026-11-30T12:57:23.493799+09:00",
   "pandoc": "pandoc 3.9.0.2",
   "engine": "scripts/md2pdf_engine.py"
 }
